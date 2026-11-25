@@ -5,7 +5,9 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="#001924"
-    android:padding="16dp">
+    android:padding="16dp"
+    android:id="@+id/main"
+    >
 
 <!--หน้าจอแสดงผล-->
     <TextView
@@ -200,6 +202,53 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="3"
+                android:backgroundTint="#6C8100"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnH"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="/"
+                android:backgroundTint="#70369d"
+                android:layout_margin="4dp"/>
+
+
+        </LinearLayout>
+
+        <!--แถวที่5-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <!--แถวปุ่ม แต่ละปุ่ม-->
+            <Button
+                android:id="@+id/btnBL"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="±"
+                android:backgroundTint="#D4FF00"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btn0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="0"
+                android:backgroundTint="#A8CA00"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnJ"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="."
                 android:backgroundTint="#6C8100"
                 android:layout_margin="4dp"/>
 
